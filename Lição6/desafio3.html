@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Challenge: Position planet</title>
+    <style>
+        /* Planeta */
+        #planet {
+            display: block;
+            margin: 0 auto;
+            width: 300px;
+            position: relative;
+        }
+
+        /* Criatura sentada sobre o planeta */
+        #creature {
+            position: absolute;
+            top: 150px;
+            left: 120px;
+            width: 80px;
+            z-index: 1; /* camada base */
+        }
+
+        /* Saudação como balão de fala da criatura */
+        #greeting {
+            position: absolute;
+            top: 50px;
+            left: 70px;
+            background: rgb(255, 255, 0);
+            border: 2px solid black;
+            font-family: "Comic Sans MS", fantasy;
+            padding: 5px;
+            width: 262px;
+            z-index: 2; /* acima da criatura */
+        }
+    </style>
+</head>
+<body>
+
+    <img id="planet" src="https://www.kasandbox.org/programming-images/space/planet.png" alt="Planet">
+
+    <div id="greeting">
+        <p>Hello! Welcome to position planet!</p>
+    </div>
+
+    <img id="creature" src="https://www.kasandbox.org/programming-images/avatars/mr-pink.png" alt="Creature">
+
+</body>
+</html>
